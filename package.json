@@ -1,6 +1,6 @@
 {
   "name": "dsh-subagent-preview",
-  "version": "0.1.8",
+  "version": "0.1.9",
   "description": "DeepSeek Harness 子智能体预览：在原生侧栏查看运行状态、实时输出和历史结果。",
   "license": "MIT",
   "type": "module",
@@ -18,7 +18,7 @@
     "RELEASE_NOTES.md"
   ],
   "engines": {
-    "dsh": "0.2.2-rc.3 || 0.2.2-rc.5",
+    "dsh": "0.3.0-rc.1",
     "node": ">=24.9.0"
   },
   "dsh": {
